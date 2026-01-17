@@ -1,0 +1,64 @@
+{
+        "type": "box",
+        "layout": "horizontal",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "股名1234",
+                "size": "md",
+                "gravity": "center",
+                "offsetTop": "xs",
+                "align": "start",
+                "wrap": true,
+                "position": "relative",
+                "scaling": true
+              }
+            ],
+            "width": "28%"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "成交價",
+                "offsetTop": "xs",
+                "gravity": "bottom",
+                "align": "end",
+                "size": "md"
+              }
+            ],
+            "width": "29%"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "金額",
+                "size": "sm",
+                "align": "end"
+              },
+              {
+                "type": "text",
+                "text": "趴數",
+                "size": "xs",
+                "align": "end"
+              }
+            ],
+            "width": "28%"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [],
+            "width": "15%"
+          }
+        ]
+}

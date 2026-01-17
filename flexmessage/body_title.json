@@ -1,0 +1,53 @@
+{
+        "type": "box",
+        "layout": "horizontal",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "名稱"
+              }
+            ],
+            "width": "28%"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "成交價"
+              }
+            ],
+            "width": "29%",
+            "alignItems": "flex-end"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "漲跌幅"
+              }
+            ],
+            "width": "28%",
+            "alignItems": "flex-end"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "text",
+                "text": "更多"
+              }
+            ],
+            "width": "15%",
+            "alignItems": "center"
+          }
+        ]
+}

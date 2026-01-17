@@ -1,0 +1,13 @@
+{
+"hero": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+        {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [{"type": "text","text": "組合今日報價","weight": "bold","decoration": "underline","margin": "xs","align": "center", "size": "lg"}]
+        }
+    ]
+  }
+}
